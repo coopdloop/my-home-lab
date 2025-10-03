@@ -1,0 +1,65 @@
+# Environment variables (SECRETS!)
+.env
+.env.*
+*.env
+
+# Data directories - contain user data and databases
+*-data/
+*-config/
+*/data/
+*/config/
+vaultwarden-data/
+pihole/
+uptime-kuma/
+grafana-data/
+loki-data/
+prometheus-data/
+immich/
+homepage/
+cosmos-data/
+stirling-pdf/
+freshrss/
+
+# SSL/TLS certificates and keys
+*.crt
+*.key
+*.pem
+*.p12
+*.pfx
+*-ssl/
+certs/
+
+# Logs
+*.log
+logs/
+**/logs/
+
+# Backups
+backups/
+cosmos-data-backup/
+*.tar.gz
+*.zip
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Docker volumes (if any)
+volumes/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Pi-specific
+queries.active
